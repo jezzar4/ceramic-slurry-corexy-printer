@@ -38,8 +38,6 @@ These values are assumed and need checking on a real machine: extruder efficienc
 - presentation: final presentation (PDF)
 - cad: SolidWorks files and STEP exports
 - bom: bill of materials
-- firmware: Marlin configuration (if included)
-- docs: Cura clay profile and operating steps
 
 ## Credits and sources
 
@@ -48,9 +46,6 @@ These values are assumed and need checking on a real machine: extruder efficienc
 - The screw extruder is adapted from the Stone Flower extruder prototype.
 - Learning references: the FabLab Barcelona pasta-print project (github.com/fablabbcn/pasta-print-3d) and corexy.com/theory.html, plus two video series on 3D printing and ceramic printing listed in the report.
 
-## Licence
-
-Add a licence here once you choose one.
 
 ## Author
 
